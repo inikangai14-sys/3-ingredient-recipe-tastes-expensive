@@ -8,9 +8,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "No wine opened: roast 4 skin-on chicken thighs on 300g red grapes "
-    "+ 6 shallots, 220°C, 35 min untouched — shattering skin; "
-    "jammy grapes do the wine's job."
+    "No wine: roast 4 skin-on chicken thighs skin-up on 300g red grapes "
+    "+ 6 halved shallots, 220°C, 35 min untouched — shattering skin; "
+    "grapes do the wine's job."
 )
 
 
